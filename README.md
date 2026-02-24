@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi 👋 I'm Tangudu Jagath Kiran
 
-<!--
-**Jagath1811/Jagath1811** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student (2027 Graduate)  
+💻 Passionate about Data Structures & Algorithms and Full-Stack Development  
+🚀 MERN Stack Developer with hands-on project experience  
+🤖 Exploring Machine Learning & Optimization Techniques  
+📍 Chennai, India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+I am a Computer Science undergraduate actively preparing for Software Development roles.  
+I enjoy solving DSA problems, building real-world full-stack applications, and working on machine learning models.  
+Currently focused on strengthening problem-solving skills and developing scalable web applications.
+
+---
+
+## 🛠 Technical Skills
+
+- **Languages:** Java, C++, Python, JavaScript  
+- **Frontend:** React.js, HTML, CSS  
+- **Backend:** Node.js, Express.js  
+- **Database:** MongoDB, MySQL  
+- **Core Areas:** Data Structures & Algorithms, OOPS, DBMS  
+
+---
+
+## 🎯 Current Goals
+
+- Solve DSA problems consistently  
+- Build strong full-stack projects  
+- Improve system design fundamentals  
+- Crack a product-based company by 2027 🚀
